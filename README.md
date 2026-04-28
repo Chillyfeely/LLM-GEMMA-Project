@@ -19,13 +19,13 @@ Below are captures from this repository showing the assistant running with retri
 
 RAG retrieves textbook-aligned snippets; the model answers within that context.
 
-Grounded answer illustrating textbook-aligned retrieval
+![Grounded answer illustrating textbook-aligned retrieval](docs/fact.png)
 
 ### Streamlit chat UI
 
 Interactive session (`gemma-ui`) with the sidebar controls and conversation thread.
 
-Streamlit Gemma Teacher chat interface
+![Streamlit Gemma Teacher chat interface](docs/chat.png)
 
 ## Requirements
 
